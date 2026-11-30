@@ -111,3 +111,7 @@ scripts/
   smoke-test.mjs      API smoke tests
   responsive-check.mjs  Layout checks across device sizes
 ```
+
+## Author
+
+Maintained by [aleksandarsilic](https://github.com/aleksandarsilic).
